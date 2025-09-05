@@ -1,0 +1,28 @@
+name: nooot_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  cupertino_icons: ^1.0.8
+  equatable: ^2.0.7
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  flutter_localizations:  # غيرت من flutter_localization إلى flutter_localizations
+    sdk: flutter
+  flutter_screenutil: ^5.9.3
+  intl: ^0.19.0  # غيرت من 0.20.2 إلى 0.19.0 للتوافق
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
